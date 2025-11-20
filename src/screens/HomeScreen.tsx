@@ -13,7 +13,7 @@ export default function HomeScreen({ navigation }: any) {
 
       <Text style={styles.title}>Bem-vindo(a), {user?.username}!</Text>
       <Text style={styles.subtitle}>
-        Monitore a qualidade das águas da sua região
+        {user?.role != "INDUSTRY" ? "Monitore a qualidade das águas da sua região" : "Monitore sua Eco da sua indústria"}
       </Text>
 
       <TouchableOpacity
@@ -36,7 +36,7 @@ export default function HomeScreen({ navigation }: any) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f0fdf4",
+    backgroundColor: "#ffffff",
     alignItems: "center",
     justifyContent: "center",
     padding: 20,

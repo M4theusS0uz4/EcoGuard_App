@@ -18,8 +18,7 @@ export default function LoginScreen({ navigation }: any) {
   async function handleLogin() {
     try {
       await signIn(email, password);
-    } catch (error: any) {
-      console.log(error);
+    } catch (error: any) {;
       const message =
         error.response?.data?.message || "Erro ao tentar fazer login.";
       Alert.alert("Erro", message);

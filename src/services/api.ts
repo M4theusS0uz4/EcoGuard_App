@@ -1,6 +1,6 @@
 import axios from "axios";
 import { authService } from "../services/auth";
-import { config } from "../config/urls";
+import { config } from "../config/config";
 
 const api = axios.create({
   baseURL: config.back_end_URL,
